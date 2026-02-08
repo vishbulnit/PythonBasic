@@ -1,0 +1,11 @@
+Last lesson we learned that there are a lot of questions to consider when you first look at a data set
+including whether you should clean or transform the data We touched briefly on a few basic operations
+to prepare data for analysis but the Titanic data set was pretty clean to begin with Data you encounter
+in the wild won't always be so friendly Text data in particular can be extremely messy and difficult to
+work with because it can contain all sorts of characters and symbols that may have little meaning for your
+analysis This lesson will cover some basic techniques and functions for working with text data in Python
+To start we'll need some text data that is a little messier than the names in the Titanic data set
+As it happens Kaggle has a data exploration competition giving users access to a database of comments made
+on Reddit.com during the month of May 2015. Since the Minnesota Timberwolves are my favorite basketball team
+let's extract the comments from the team's fan subreddit and use it as an example of messy text for this lesson
+Let's start by loading the data and checking its structure and a few of the comments
